@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagnóstico MEI gratuito — VM Contabilidade</title>
+<meta name="description" content="Recebe no Pix do CPF e tá com medo da reforma tributária? Responde 4 perguntas rápidas e descobre se o MEI é o caminho pro teu negócio continuar simples, com DAS fixo e sem nota pra cada cliente.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="VM Contabilidade">
+<meta property="og:title" content="Diagnóstico MEI gratuito — VM Contabilidade">
+<meta property="og:description" content="4 perguntas rápidas pra descobrir se o MEI é o caminho pro teu negócio continuar simples com a reforma tributária. Sem compromisso.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Diagnóstico MEI gratuito — VM Contabilidade">
+<meta name="twitter:description" content="4 perguntas rápidas pra descobrir se o MEI é o caminho pro teu negócio continuar simples com a reforma tributária.">
+<meta property="og:image" content="vm-solucoes.jpg">
+<link rel="icon" href="vm-monograma.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#123b46;--blue:#1f5462;--blue2:#2e7d8c;--ink:#17333c;--muted:#55707a;--bg:#edf4f4;--card:#fff;--line:#d3e2e3;--green:#1faa59}
+body{font-family:Montserrat,system-ui,sans-serif;background:radial-gradient(900px 500px at 85% -10%,#cfe4e4 0,transparent 60%),var(--bg);color:var(--ink);min-height:100vh}
+.wrap{max-width:520px;margin:0 auto;padding:22px 18px 40px}
+.brandbar{display:flex;align-items:center;gap:14px;background:#1f5462;border-radius:20px;padding:14px 16px;margin-bottom:20px;box-shadow:0 14px 30px rgba(18,59,70,.22)}
+.brandbar .mark{width:74px;height:58px;flex:0 0 auto;background:#fff;border-radius:14px;display:grid;place-items:center;padding:6px}
+.brandbar .mark img{width:100%;height:100%;object-fit:contain;display:block}
+.brandbar .wordmark{flex:1;min-width:0}
+.brandbar .wordmark img{width:100%;max-height:62px;object-fit:contain;display:block}
+.logo{width:76px;height:52px;border-radius:14px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;padding:7px 9px;box-shadow:0 8px 20px rgba(31,84,98,.14)}
+.logo img{width:100%;height:100%;object-fit:contain;display:block}
+.brand{font-weight:800;color:var(--navy);line-height:1.15}
+.brand small{display:block;font-weight:600;color:var(--muted);font-size:12px}
+.seg{display:flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px;margin-bottom:16px}
+.seg span{flex:1;text-align:center;padding:9px 6px;border-radius:999px;font-size:13px;font-weight:700;color:var(--muted)}
+.seg .on{background:linear-gradient(90deg,var(--navy),var(--blue));color:#fff}
+h1{font-size:27px;line-height:1.18;color:var(--navy);letter-spacing:-.02em}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--blue),var(--blue2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);font-size:15px;line-height:1.55;margin:10px 0 18px}
+.dots{display:flex;gap:6px;margin:6px 0 8px}
+.dots i{height:6px;flex:1;border-radius:99px;background:#c4d9da}
+.dots i.on{background:linear-gradient(90deg,var(--navy),var(--blue2))}
+.qnum{font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px 18px;box-shadow:0 14px 34px rgba(18,59,70,.09)}
+.q{font-size:20px;font-weight:800;color:var(--navy);line-height:1.3;margin-bottom:16px}
+.opt{display:block;width:100%;text-align:left;background:#f4f8f8;border:1.5px solid var(--line);border-radius:16px;padding:16px;margin-bottom:10px;font:inherit;font-weight:700;font-size:15px;color:var(--ink);cursor:pointer;transition:.15s}
+.opt small{display:block;font-weight:600;color:var(--muted);font-size:13px;margin-top:3px}
+.opt:hover,.opt:focus{border-color:var(--blue);background:#e6f0f0;transform:translateY(-1px)}
+.back{background:none;border:0;font:inherit;font-weight:700;color:var(--muted);cursor:pointer;margin-top:6px;padding:8px 2px}
+.badge{display:inline-block;background:#e7f6ee;color:#0d7a3e;font-weight:800;font-size:12px;letter-spacing:.06em;padding:6px 11px;border-radius:999px;margin-bottom:12px}
+.badge.soft{background:#e6f0f0;color:var(--blue)}
+.offer{background:#f4f8f8;border:1px solid var(--line);color:var(--ink);border-radius:18px;padding:16px 18px;margin:14px 0}
+.offer b{color:var(--navy);display:block;line-height:1.3;margin-bottom:5px}
+.offer span{color:var(--muted);font-size:14px;font-weight:600;line-height:1.55;display:block}
+ul{list-style:none;margin:14px 0}
+li{padding:8px 0 8px 30px;position:relative;font-size:15px;line-height:1.5;color:var(--ink)}
+li:before{content:"✓";position:absolute;left:0;top:7px;width:21px;height:21px;border-radius:50%;background:#e7f6ee;color:#0d7a3e;font-weight:800;display:grid;place-items:center;font-size:13px}
+.wpp{display:flex;align-items:center;justify-content:center;gap:10px;height:54px;border-radius:16px;background:var(--green);color:#fff;text-decoration:none;font-weight:800;font-size:16px;box-shadow:0 10px 24px rgba(31,170,89,.3)}
+.trust{display:flex;align-items:center;gap:12px;background:#f4f8f8;border:1px solid var(--line);border-radius:18px;padding:14px;margin:16px 0 0}
+.trust .logo{flex:0 0 auto}
+.trust b{color:var(--navy);display:block;line-height:1.25}
+.trust span{color:var(--muted);font-size:13px;line-height:1.45;display:block;margin-top:3px}
+.note{font-size:12.5px;color:var(--muted);line-height:1.55;margin-top:14px}
+.foot{text-align:center;color:var(--muted);font-size:12px;margin-top:22px;line-height:1.6}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="brandbar" aria-label="VM Soluções">
+    <div class="mark"><img src="vm-monograma.jpg" alt="Monograma VM"></div>
+    <div class="wordmark"><img src="vm-solucoes.jpg" alt="VM Soluções"></div>
+  </header>
+  <section id="quiz">
+    <h1>Recebe no Pix do CPF e tá com medo da <em>reforma</em>?</h1>
+    <p class="sub">A dúvida de quem vende serviço é uma só: <b>vou ter que emitir nota pra cada cliente e pagar imposto sobre tudo?</b> Responde 4 perguntas rápidas e descobre o caminho mais simples pro teu negócio. Sem compromisso e sem pedir CPF ou CNPJ.</p>
+    <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
+    <div class="qnum" id="qnum">Pergunta 1 de 4</div>
+    <div class="card">
+      <div class="q" id="qtext"></div>
+      <div id="opts"></div>
+      <button class="back" id="back" hidden>← Voltar</button>
+    </div>
+  </section>
+
+  <section id="aprovado" hidden>
+    <div class="card">
+      <span class="badge">✓ TEU NEGÓCIO TEM POTENCIAL MEI</span>
+      <div class="q">Tu já vende todo mês e quer crescer. Dá pra formalizar sem complicar.</div>
+      <p class="sub">Organizar agora é o que separa quem só se vira de quem passa dos R$ 100 mil com segurança. Com a reforma tributária, quem tá no Pix do CPF fica exposto. Como MEI, teu negócio de serviço continua leve:</p>
+      <ul>
+        <li><b>DAS fixo todo mês</b> — sem surpresa, sem conta de imposto sobre cada venda</li>
+        <li><b>Sem nota pra cada cliente pessoa física</b> — a declaração anual faz o papel do documento fiscal a partir de 2027</li>
+        <li>Nota só quando o cliente tem CNPJ</li>
+        <li>CNPJ pra maquininha, conta PJ e crédito no nome do negócio</li>
+      </ul>
+      <div class="trust"><div class="logo"><img src="vm-monograma.jpg" alt="VM"></div><div><b>É aqui que entra a VM Contabilidade</b><span>Atendimento em Fortaleza, Eusébio e Cascavel-CE. A gente confere tua atividade e teu faturamento antes de abrir qualquer coisa — se o MEI não for o melhor caminho, a gente te diz.</span></div></div>
+      <div class="offer"><b>Condição especial pra quem fez o diagnóstico</b><span>Na conversa, o consultor te apresenta o acompanhamento completo e o valor já com o contexto do teu negócio. Tu não precisa decidir nada agora.</span></div>
+      <!-- Consultor: (85) 99439-3530 -->
+      <a class="wpp" id="wpp" href="#" target="_blank" rel="noopener">💬 Conversar com o consultor</a>
+      <p class="note">Conversa sem compromisso: o consultor recebe tuas respostas, te explica o próximo passo e tu decide no teu tempo.</p>
+    </div>
+  </section>
+
+  <section id="orientacao" hidden>
+    <div class="card">
+      <span class="badge soft">ANTES DE FORMALIZAR, ENTENDE ISSO</span>
+      <div class="q">Pelo que tu respondeu, o melhor agora é se preparar.</div>
+      <p class="sub">Não é um “não” — é o caminho certo pra não pagar contabilidade antes da hora:</p>
+      <ul>
+        <li><b>Reforma tributária:</b> o MEI continua existindo e pagando DAS fixo; a partir de 2027 a declaração anual faz o papel do documento fiscal pra cliente pessoa física.</li>
+        <li><b>Nota fiscal:</b> pra cliente com CNPJ, a nota continua obrigatória. Pra pessoa física, sem nota a cada atendimento.</li>
+        <li><b>Hora de formalizar:</b> quando tu já vende todo mês, fatura a partir de uns R$ 2 mil e quer organizar pra crescer — aí o CNPJ se paga e vira base pra passar dos R$ 100 mil.</li>
+        <li>Enquanto isso, separa o dinheiro do negócio do teu dinheiro pessoal. Isso já te coloca na frente.</li>
+      </ul>
+      <p class="note">Quando teu negócio chegar nesse ponto, volta aqui e refaz o diagnóstico — leva menos de 1 minuto.</p>
+      <button class="opt" onclick="location.reload()">Refazer o diagnóstico</button>
+    </div>
+  </section>
+
+  <p class="foot">Diagnóstico gratuito, sem compromisso<br>Não pedimos CPF/CNPJ aqui e nada fica salvo.</p>
+</main>
+<script>
+const PERGUNTAS=[
+ {q:"Tu já vende hoje?",opts:[
+   ["Vendo todo mês","O negócio já tá rodando","todo-mes"],
+   ["Vendo de vez em quando","Ainda é renda extra","vez-em-quando"],
+   ["Vou começar agora","Tô montando o negócio","comecando"]]},
+ {q:"Quanto teu negócio fatura por mês, mais ou menos?",opts:[
+   ["Até R$ 1 mil","","ate-1k"],
+   ["De R$ 1 mil a R$ 2 mil","","1-2k"],
+   ["De R$ 2 mil a R$ 5 mil","","2-5k"],
+   ["Mais de R$ 5 mil","","5k-mais"]]},
+ {q:"Como tu recebe dos clientes?",opts:[
+   ["Pix no meu CPF","","pix-cpf"],
+   ["Maquininha","","maquininha"],
+   ["Dinheiro","","dinheiro"],
+   ["Um pouco de cada","","misto"]]},
+ {q:"Você quer organizar seu negócio pra crescer com segurança — e passar dos R$ 100 mil de faturamento?",opts:[
+   ["Quero, e quero começar agora","Formalizar certo pra crescer tranquilo","agora-ambicao"],
+   ["Quero crescer, mas tô só pesquisando","Quero entender primeiro","pesquisando"],
+   ["Não, só quero me virar do jeito que tá","Sem plano de crescimento por enquanto","sem-ambicao"]]}
+];
+let passo=0;const resp=[];
+const qtext=document.getElementById('qtext'),opts=document.getElementById('opts'),
+qnum=document.getElementById('qnum'),dots=document.querySelectorAll('#dots i'),
+back=document.getElementById('back');
+function render(){
+  const p=PERGUNTAS[passo];
+  qtext.textContent=p.q;qnum.textContent=`Pergunta ${passo+1} de 4`;
+  dots.forEach((d,i)=>d.className=i<=passo?'on':'');
+  back.hidden=passo===0;opts.innerHTML='';
+  p.opts.forEach(([t,s,v])=>{
+    const b=document.createElement('button');b.className='opt';
+    b.innerHTML=t+(s?`<small>${s}</small>`:'');
+    b.onclick=()=>{resp[passo]={t,v};passo<3?(passo++,render()):resultado()};
+    opts.appendChild(b);
+  });
+}
+back.onclick=()=>{passo--;render()};
+function resultado(){
+  document.getElementById('quiz').hidden=true;
+  const potencial=resp[0].v==='todo-mes'&&['2-5k','5k-mais'].includes(resp[1].v)&&resp[3].v==='agora-ambicao';
+  if(potencial){
+    document.getElementById('aprovado').hidden=false;
+    const resumo=resp.map((r,i)=>`${i+1}. ${PERGUNTAS[i].q} ${r.t}`).join('\n');
+    const msg=`Oi! Fiz o diagnóstico MEI da VM e deu potencial pro meu negócio.\n${resumo}\nQueria conversar pra entender o próximo passo, sem compromisso.`;
+    // Consultor: (85) 99439-3530
+    document.getElementById('wpp').href='https://wa.me/5585994393530?text='+encodeURIComponent(msg);
+  }else{
+    document.getElementById('orientacao').hidden=false;
+  }
+  window.scrollTo(0,0);
+}
+render();
+</script>
+</body>
+</html>
